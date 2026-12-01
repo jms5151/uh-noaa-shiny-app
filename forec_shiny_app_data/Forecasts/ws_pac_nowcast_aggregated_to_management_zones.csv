@@ -1,4 +1,4 @@
-ID,Region,Date,type,Lwr,value,Upr,drisk
+ID,Region,Date,type,Lwr,value,Upr,drisk 
 cnmi_1,guam_cnmi,2026-09-13,nowcast,0.8,1.6,3.2,1
 cnmi_1,guam_cnmi,2026-09-20,nowcast,0.8,1.6,4.0,1
 cnmi_1,guam_cnmi,2026-09-27,nowcast,0.8,1.6,4.0,1
